@@ -3,21 +3,17 @@
 ## Structure v1
 - flake exposes all build targets for different system architectures
 - create image using list of partition
-(name, label, partuuid, size, location, filesystem type and source)
+(name, size, filesystem type and content)
 - split different partitions into smaller pieces by function / module 
 
 
 ## Topics
 ###TODO
-- copy kernel modules (drivers to /lib/modules in rootfs)
-- root fs
-- udev daemon
 
 ##OPTIONAL
 - bootloader configuration
-- init system (pid 1) configuration
-- initramfs (avoid custom kernel, and enable disk encryption etc.)
+- udev daemon
 
 ###DONE
 - image partitioning
-- initrd
+- initramfs (avoid custom kernel, and maybe enable disk encryption etc.)
