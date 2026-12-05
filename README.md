@@ -8,12 +8,12 @@
 
 
 ## Topics
-###TODO
+### TODO
 
-##OPTIONAL
+### OPTIONAL
 - bootloader configuration
 - udev daemon
 
-###DONE
+### DONE
 - image partitioning
 - initramfs (avoid custom kernel, and maybe enable disk encryption etc.)
