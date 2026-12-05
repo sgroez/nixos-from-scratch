@@ -1,4 +1,5 @@
-{ pkgs }: pkgs.writeScript "udhcpc.script" ''
+{ pkgs }:
+pkgs.writeScript "udhcpc.script" ''
   #!${pkgs.busybox}/bin/sh
   case "$1" in
     deconfig)

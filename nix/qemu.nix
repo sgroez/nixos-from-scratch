@@ -25,4 +25,3 @@ pkgs.writeShellApplication {
       -display none
   '';
 }
-
